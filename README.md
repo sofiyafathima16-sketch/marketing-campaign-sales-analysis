@@ -28,10 +28,8 @@ How to Run Locally
 
 1. Clone this repository:bash
 git clone https://github.com/sofiyafathima16-sketch/marketing-campaign-sales-analysis.git
-Use code with caution.
 2. Install required libraries:bash
 pip install pandas matplotlib seaborn streamlit
-Use code with caution.
 3. Run the Streamlit dashboard:bash
 streamlit run dashboard.py
 Use code with caution.
